@@ -2,8 +2,6 @@
 
 Software deals still running for Cyber Monday and Cyber Week 2026, for creators, Etsy sellers, Shopify stores, real estate agents, marketers, and small businesses. Every link goes to the vendor's own deal or pricing page, and none are affiliate links. Confirm the price, code, and dates there before you buy.
 
-> Maintained by [Bilal Ararou](https://github.com/bilalararou), who works at Nuelink. That is why Nuelink is featured at the top.
-
 **Last updated Nov 30, 2026.** Deals that have ended are removed.
 
 ## Contents
